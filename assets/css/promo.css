@@ -1,0 +1,138 @@
+.promo-page {
+  background-color: #010c41;
+  color: white;
+  padding: 2rem;
+}
+
+.promo-main {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.promo-main h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.promo-main p {
+  font-size: 1.1rem;
+  color: #ffd;
+}
+
+.promo-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.promo-grid img {
+  width: 280px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.2s;
+}
+
+.promo-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Carousel Section */
+.promo-carousel {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.carousel-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.carousel-track {
+  display: flex;
+  overflow-x: auto;
+  gap: 1rem;
+  padding: 1rem 0;
+  scroll-behavior: smooth;
+  max-width: 1000px;
+}
+
+.carousel-track img {
+  height: 140px;
+  width: 220px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+#prev, #next {
+  font-size: 1.8rem;
+  background-color: transparent;
+  color: #b4c3eb;
+  border: none;
+  cursor: pointer;
+}
+
+/* Promo Detail Page */
+.promo-detail {
+  padding: 2rem;
+  background-color: #010c41;
+  color: white;
+  text-align: center;
+}
+
+.promo-detail-img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 12px;
+  margin: 1rem 0;
+}
+
+.promo-detail-content {
+  text-align: left;
+  background-color: #001264;
+  padding: 1.5rem;
+  border-radius: 8px;
+  line-height: 1.6;
+  margin-top: 1rem;
+}
+
+.promo-back {
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.promo-back a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  border: 1px solid #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: background-color 0.2s;
+}
+
+.promo-back a:hover {
+  background-color: #000000;
+}
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .promo-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Promo Carousel */
+  .carousel-track {
+    max-width: 90%;
+  }
+  .carousel-track img {
+    height: 100px;
+    width: 160px;
+  }
+}

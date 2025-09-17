@@ -1,0 +1,138 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sinéfolis | Home</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <link rel="stylesheet" href="./assets/css/cinema.css" />
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <a href="Index.html"class = "logo">Sinéfolis</a>
+      <form class="search-bar">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Search for movie titles or theater" />
+      </form>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="now-showing.html">Now Showing</a></li>
+        <li><a href="promo.html">Promotions</a></li>
+        <li><a href="cinema.html">Cinema Locations</a></li>
+        <li><a href="feedback.html">Feedbacks</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="cinema-page">
+    <h1>All Sinéfolis Cinema Outlets</h1>
+    <input type="text" id="cinemaSearch" placeholder="Search cinema name..." onkeyup="filterCinemas()">
+    <p id="noResult" style="display: none; color: #fff; margin-top: 1rem;">Sorry, there is no cinema at that location.</p>
+    <div class="cinema-grid">
+      <button class="cinema-card" onclick="openPopup('aeon')">
+        <img src="./assets/images/cinemas/Cinema 1.webp" alt="AEON" />
+        <h3>AEON Mall Sinéfolis</h3>
+      </button>
+
+      <button class="cinema-card" onclick="openPopup('Agora')">
+        <img src="./assets/images/cinemas/Cinema 2.webp" alt="Agora" />
+        <h3>Agora Mall Sinéfolis</h3>
+      </button>
+
+      <button class="cinema-card" onclick="openPopup('Arion')">
+        <img src="./assets/images/cinemas/Cinema 3.webp" alt="Arion" />
+        <h3>Arion Sinéfolis</h3>
+      </button>
+
+      <button class="cinema-card" onclick="openPopup('Artha')">
+        <img src="./assets/images/cinemas/Cinema 4.webp" alt="Artha Gading Mall Sinéfolis" />
+        <h3>Artha Gading Mall Sinéfolis</h3>
+      </button>
+
+      <button class="cinema-card" onclick="openPopup('Baywalk')">
+        <img src="./assets/images/cinemas/Cinema 5.webp" alt="Baywalk" />
+        <h3>Baywalk Pluit Mall Sinéfolis</h3>
+      </button>
+
+      <button class="cinema-card" onclick="openPopup('Cijantung')">
+        <img src="./assets/images/cinemas/Cinema 6.webp" alt="Djantung" />
+        <h3> Cijantung Sinéfolis</h3>
+      </button>
+      <button class="cinema-card" onclick="openPopup('Citra')">
+        <img src="./assets/images/cinemas/Cinema 7.webp" alt="Citra" />
+        <h3>Citra Experience Sinéfolis</h3>
+      </button>
+      <button class="cinema-card" onclick="openPopup('Djakarta')">
+        <img src="./assets/images/cinemas/Cinema 8.webp" alt="Djakarta Sinéfolis" />
+        <h3>Djakarta Sinéfolis</h3>
+      </button>
+      <button class="cinema-card" onclick="openPopup('Emporium')">
+        <img src="./assets/images/cinemas/Cinema 9.webp" alt="Emporium Sinéfolis" />
+        <h3>Emporium Sinéfolis</h3>
+      </button>
+      <button class="cinema-card" onclick="openPopup('Gandaria')">
+        <img src="./assets/images/cinemas/Cinema 10.webp" alt="Gandaria City Sinéfolis" />
+        <h3>Gandaria City Sinéfolis</h3>
+      </button>
+      <button class="cinema-card" onclick="openPopup('Paragon')">
+        <img src="./assets/images/cinemas/Cinema 11.webp" alt="Paragon" />
+        <h3>Grand Paragon Sinéfolis</h3>
+      </button>
+      <button class="cinema-card" onclick="openPopup('Hollywood')">
+        <img src="./assets/images/cinemas/Cinema 12.webp" alt="Hollywood Sinéfolis" />
+        <h3>Hollywood Sinéfolis</h3>
+      </button>
+      <button class="cinema-card" onclick="openPopup('Kelapa')">
+        <img src="./assets/images/cinemas/Cinema 13.webp" alt="Kelapa Gading Sinéfolis" />
+        <h3>Kelapa Gading Sinéfolis</h3>
+      </button>
+      <button class="cinema-card" onclick="openPopup('Metropole')">
+        <img src="./assets/images/cinemas/Cinema 14.webp" alt="Metropole Sinéfolis" />
+        <h3>Metropole Sinéfolis</h3>
+      </button>
+      <button class="cinema-card" onclick="openPopup('Senayan')">
+        <img src="./assets/images/cinemas/Cinema 15.webp" alt="Plaza Senayan Sinéfolis" />
+        <h3>Plaza Senayan Sinéfolis</h3>
+      </button>
+    </div>
+  </main>
+
+  <!-- Popup -->
+  <div class="popup-overlay" id="popup">
+    <div class="popup-box">
+      <span class="close-btn" onclick="closePopup()">x</span>
+      <img id="popup-img" src="" alt="Cinema Photo" />
+      <h2 id="popup-name"></h2>
+      <p id="popup-address"></p>
+      <img id="popup-map" src="" alt="Map" class="map-preview" />
+    </div>
+  </div>
+
+  <script src="./assets/js/cinema.js"></script>
+</body>
+</html>
+
+  <footer class="main-footer">
+    <div class="footer-top">
+      <div>
+        <h4>PT Sinéfolis Cinemas Tbk</h4>
+        <p>Jl. Cianjur, Cikini Raya 230<br>Jakarta 12345, Indonesia</p>
+      </div>
+      <div class="footer-links">
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Career</a></li>
+          <li><a href="#">News</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <p>Follow Us</p>
+        <!-- Add icons here using <img> or font-awesome -->
+        <span>📸 🐦 ▶️ 🔔</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 PT Sinéfolis Cinemas Tbk</p>
+    </div>
+  </footer>

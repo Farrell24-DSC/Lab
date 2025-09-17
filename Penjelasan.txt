@@ -1,0 +1,42 @@
+Matthew Farrell Kurniawan - 2702280850
+
+
+Website Sinéfolis ini adalah platform digital yang dirancang untuk merepresentasikan layanan bioskop premium Sinéfolis secara online. Aplikasi ini memungkinkan pengguna untuk:
+
+1. Melihat film yang sedang tayang
+2. Melihat promosi eksklusif
+3. Menemukan lokasi bioskop Sinéfolis
+4. Mengirimkan feedback atau masukan
+
+Terdiri dari 5 halaman utama:
+Landing Page (Halaman Utama)
+Menampilkan slogan, informasi jumlah bioskop & layar di Indonesia
+Ilustrasi peta Indonesia
+Showcase pengalaman menonton (Sinéfolis, Gold, Comfort, IMAX)
+Desain kuat visual branding biru tua - biru muda - putih
+
+Promotions Page
+Menampilkan 3 promosi utama (klik buka halaman detail promosi)
+Carousel interaktif 8 promosi lain (geser kiri/kanan, auto-loop)
+Layout bersih dan informatif
+
+Now Showing Page
+Menampilkan daftar film yang sedang tayang
+Setiap poster bisa diklik untuk melihat detail film: sinopsis, rating, durasi, jadwal
+Background poster film dengan blur yang estetik
+
+Cinema Locations Page
+Menampilkan galeri 15 cabang bioskop Sinéfolis
+Setiap gambar bioskop bisa diklik untuk melihat:
+    Foto interior
+    Nama lengkap
+    Alamat
+    Peta lokasi (gambar)
+Fitur pencarian real-time untuk filter lokasi berdasarkan nama/mall
+
+Feedback Page
+Formulir dengan 5 field: nama, usia, email, nomor hp, feedback
+Validasi manual (tanpa regex) menggunakan JavaScript
+Highlight error (border merah), pesan error/sukses
+Setelah submit berhasil, form di-reset
+Desain simple, fokus pada pengalaman pengguna

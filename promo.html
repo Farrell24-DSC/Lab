@@ -1,0 +1,91 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sinéfolis | Home</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <link rel="stylesheet" href="./assets/css/promo.css" />
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <a href="Index.html"class = "logo">Sinéfolis</a>
+      <form class="search-bar">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Search for movie titles or theater" />
+      </form>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="now-showing.html">Now Showing</a></li>
+        <li><a href="promo.html">Promotions</a></li>
+        <li><a href="cinema.html">Cinema Locations</a></li>
+        <li><a href="feedback.html">Feedbacks</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ <main class="promo-page">
+    <section class="promo-main">
+      <h1>Today's Promo</h1>
+      <p>Unmissable Deals for Movie Lovers!</p>
+      <div class="promo-grid">
+        <a href="promo-detail1.html"><img src="./assets/images/Promotions/Iklan 9.jpg" alt="Promo 1" /></a>
+        <a href="promo-detail2.html"><img src="./assets/images/Promotions/iklan 10.jpg" alt="Promo 2" /></a>
+        <a href="promo-detail3.html"><img src="./assets/images/Promotions/Iklan 11.jpg" alt="Promo 3" /></a>
+      </div>
+    </section>
+
+    <section class="promo-carousel">
+      <div class="carousel-wrapper">
+        <button id="prev">◀</button>
+        <div class="carousel-track" id="carouselTrack">
+          <img src="./assets/images/Promotions/Iklan 1.webp" alt="Ad 1" />
+          <img src="./assets/images/Promotions/Iklan 2.jpg" alt="Ad 2" />
+          <img src="./assets/images/Promotions/iklan 3.jpg" alt="Ad 3" />
+          <img src="./assets/images/Promotions/iklan 4.webp" alt="Ad 4" />
+          <img src="./assets/images/Promotions/Iklan 5.webp" alt="Ad 5" />
+          <img src="./assets/images/Promotions/Iklan 6.jpg" alt="Ad 6" />
+          <img src="./assets/images/Promotions/iklan 7.jpg" alt="Ad 7" />
+          <img src="./assets/images/Promotions/iklan 8.jpg" alt="Ad 8" />
+        </div>
+        <button id="next">▶</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="footer-top">
+      <div>
+        <h4>PT Sinéfolis Cinemas Tbk</h4>
+        <p>Jl. Cianjur, Cikini Raya 230<br>Jakarta 12345, Indonesia</p>
+      </div>
+      <div class="footer-links">
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Career</a></li>
+          <li><a href="#">News</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <p>Follow Us</p>
+        <!-- Add icons here using <img> or font-awesome -->
+        <span>📸 🐦 ▶️ 🔔</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 PT Sinéfolis Cinemas Tbk</p>
+    </div>
+  </footer>
+   <style>
+  .carousel-track::-webkit-scrollbar {
+    display: none;
+  }
+  .carousel-track {
+    scrollbar-width: none;
+  }
+  </style>
+<script src="./assets/js/promo.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,117 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #010c41;
+  color: #ffffff;
+}
+
+main {
+  flex: 1;
+}
+
+.feedback-form {
+  max-width: 800px;
+  margin: 2rem auto;
+  background-color: #001264;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  font-family: Arial, sans-serif;
+}
+
+.feedback-form h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+}
+
+.feedback-form input[type="text"],
+.feedback-form input[type="email"],
+.feedback-form input[type="number"],
+.feedback-form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  background-color: #fff;
+  color: #333;
+  box-sizing: border-box;
+  transition: border 0.3s, box-shadow 0.3s;
+  font-family: Arial, sans-serif;
+}
+
+.feedback-form input:focus,
+.feedback-form textarea:focus {
+  outline: none;
+  border: 2px solid #000000;
+  box-shadow: 0 0 5px #000000;
+}
+
+.feedback-form input.error,
+.feedback-form textarea.error {
+  border: 2px solid red;
+  box-shadow: 0 0 5px red;
+}
+
+.feedback-form textarea {
+  height: 150px;
+  resize: none;
+  font-family: Arial, sans-serif;
+}
+
+.row {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.row .form-group {
+  flex: 1;
+  min-width: 240px;
+}
+
+.submit-btn {
+  background-color: #00103b;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.submit-btn:hover {
+  background-color: #b4c3eb;
+}
+
+#form-message {
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: bold;
+  color: red;
+  font-family: Arial, sans-serif;
+}
+
+@media screen and (max-width: 768px) {
+  .row {
+    flex-direction: column;
+  }
+}
